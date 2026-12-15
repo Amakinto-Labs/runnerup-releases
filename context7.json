@@ -1,0 +1,16 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "RunnerUp",
+  "description": "Native macOS app for running 1–4 shared GitHub Actions runner slots (native macOS and OrbStack Linux) across private repositories on Apple Silicon.",
+  "folders": ["docs"],
+  "excludeFolders": [],
+  "excludeFiles": [],
+  "rules": [
+    "Route workflow jobs to RunnerUp with runs-on: [self-hosted, runnerdeck, project-<repo>, macOS] or [self-hosted, runnerdeck, project-<repo>, Linux], where <repo> is the lowercase repository name without the owner prefix.",
+    "Assign only private repositories where you have GitHub admin access. Disable or remove a repository before making it public.",
+    "Each Apple Silicon Mac shares 1 to 4 parallel runner slots across all assigned private repositories using ephemeral just-in-time (JIT) GitHub runner registrations.",
+    "Install macOS 14 Sonoma or later on Apple Silicon. Install OrbStack separately if you want isolated Linux runner slots.",
+    "First runner slot on one Mac is free with no card required. Starter (€9.95/month) covers up to 4 parallel slots on 1 Mac; Pro (€19.95/month) covers unlimited Macs with up to 4 slots each."
+  ],
+  "url": "https://context7.com/amakinto-labs/runnerup-releases"
+}
