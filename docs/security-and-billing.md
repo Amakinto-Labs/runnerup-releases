@@ -13,10 +13,10 @@ RunnerUp is built for private repositories with strict separation between GitHub
 
 ## Plans & Stripe Billing
 
-| Plan | Price | Slots & Macs | Notes |
-|---|---|---|---|
-| **Free** | €0 | 1 slot on 1 Apple Silicon Mac | No card required. Mix macOS or Linux and share across assigned private repos. Free RunnerUp account required. |
-| **Starter** | €9.95 / month | Up to 4 parallel slots on 1 Mac | Mix native macOS & OrbStack Linux together. Covers unlimited private admin repos. Transferable between Macs with a 7-day cooldown. |
-| **Pro** | €19.95 / month | Unlimited Macs, up to 4 slots per Mac | Automatic GitHub pool routing across all signed-in Macs. |
+| Plan | Price | What's included |
+|---|---|---|
+| **Free** | €0 (no card needed) | 1 runner slot on 1 Mac · Native macOS or OrbStack Linux · Unlimited private repos · One-click workflow setup |
+| **Starter** | €9.95 / month | Everything in Free, plus up to 4 parallel slots on 1 Mac (run macOS and Linux jobs at the same time) |
+| **Pro** | €19.95 / month | Everything in Starter, plus unlimited Macs on one account with up to 4 parallel slots on every Mac |
 
-Subscriptions are handled inside the RunnerUp macOS app via **Stripe Checkout** (with promotion code support) and managed anytime through the **Stripe Customer Portal**.
+Subscriptions are completed in the RunnerUp macOS app via Stripe Checkout (including promo codes) and can be updated or canceled anytime in Stripe.
