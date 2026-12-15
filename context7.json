@@ -2,7 +2,9 @@
   "$schema": "https://context7.com/schema/context7.json",
   "projectTitle": "RunnerUp",
   "description": "Native macOS app for running 1–4 shared GitHub Actions runner slots (native macOS and OrbStack Linux) across private repositories on Apple Silicon.",
-  "folders": ["docs"],
+  "folders": [
+    "docs"
+  ],
   "excludeFolders": [],
   "excludeFiles": [],
   "rules": [
@@ -12,5 +14,6 @@
     "Install macOS 14 Sonoma or later on Apple Silicon. Install OrbStack separately if you want isolated Linux runner slots.",
     "First runner slot on one Mac is free with no card required. Starter (€9.95/month) covers up to 4 parallel slots on 1 Mac; Pro (€19.95/month) covers unlimited Macs with up to 4 slots each."
   ],
-  "url": "https://context7.com/amakinto-labs/runnerup-releases"
+  "url": "https://context7.com/amakinto-labs/runnerup-releases",
+  "public_key": "pk_mvdlxeSxGanbBYKi1rI1i"
 }
